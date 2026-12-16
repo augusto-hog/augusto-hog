@@ -5,7 +5,7 @@
 **Desenvolvedor Full Stack Pleno | Python · Django · Oracle SQL · APIs REST**
 **IA Generativa e Agentes (Codex, Claude) | Sistemas críticos em saúde**
 
-Desenvolvedor na **Honcord** desde 2023, onde evoluo o **honbs**, sistema que cobre todo o ciclo do banco de sangue, da doação à transfusão, utilizado em processo de acreditação da **AABB**, com foco em rastreabilidade, qualidade e segurança. Também trabalho com integrações e soluções a partir de dados do **Tasy**.
+Desenvolvedor na **Honcord** desde 2023, onde evoluo o **HONBS**, sistema que cobre todo o ciclo do banco de sangue, da doação à transfusão, utilizado em processo de acreditação da **AABB**, com foco em rastreabilidade, qualidade e segurança. Também trabalho com integrações e soluções a partir de dados do **Tasy**.
 
 Meu diferencial é usar **IA generativa e agentes** no fluxo de desenvolvimento: Codex, Claude e sistemas multi-agentes para acelerar entregas sem perder qualidade, com testes automatizados e revisão cuidadosa.
 
