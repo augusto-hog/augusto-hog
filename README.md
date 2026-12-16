@@ -47,7 +47,7 @@ Meu trabalho principal hoje é em sistema corporativo privado, por isso nem tudo
 
 ## Contato
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-00573F?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/augusto-henrique-oliveira-gomes1501/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-00573F?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/augusto-hog/)
 [![Gmail](https://img.shields.io/badge/Gmail-00573F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:augusto.hog@gmail.com)
 
 📍 Goiânia, GO, Brasil · Aberto a oportunidades remotas e híbridas
